@@ -1,13 +1,15 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Baliji Niroop. Automobile engineering student exploring where vehicles meet IoT, AI and ML." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Baliji Niroop. Automobile engineering student exploring where vehicles meet IoT, AI and ML." width="100%">
 </picture>
 
-I study Automobile Engineering (VII semester) at VNR VJIET and learn by building: models that estimate battery health from imperfect real-world signals, software that screens vehicle telemetry for faults, and fail-safe embedded firmware. Every project below says what works, what is tested and what is not.
+I'm a B.Tech Automobile Engineering student (VII semester) at VNR VJIET in Hyderabad. I'm drawn to the point where vehicles meet software: EV systems, vehicle safety, and bringing IoT, AI and machine learning into automotive technology. I learn by building, and I'm looking for internships and research work where I can keep doing that.
 
 [LinkedIn](https://www.linkedin.com/in/niroop-b-061a17374) · Open to internships, research and collaboration
 
 ### Projects
+
+A few things I have built along the way. Each one says what works, what is tested and what is not.
 
 **[Battery Passport Estimator](https://github.com/Baliji-Niroop/EV-BATTERY-PASSPORT)**<br>
 A signed battery-health certificate built from the short, noisy slice of charging a car actually logs. It reports state of health with a calibrated interval, separates lithium loss from active-material loss, and withholds the number when conditions fall outside its training data.<br>
