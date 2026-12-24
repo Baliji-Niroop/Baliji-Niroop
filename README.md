@@ -1,13 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Baliji Niroop. Building machines that sense, think and adapt." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
+  <img src="assets/profile-banner-light.svg" alt="Baliji Niroop. Building things smarter, with an eye on what’s next." width="100%">
 </picture>
 
-**Every vehicle is full of signals. I study them, work with them and build towards what comes next.**
+**I'm curious about machines: how they work, why they fail and how to make them smarter.**
 
-I'm a final-year Automobile Engineering student at VNR VJIET, Hyderabad, graduating in 2027. I like understanding how a vehicle works, finding what could be better and turning the idea into something I can test, using AI-assisted development.
+I'm a final-year Automobile Engineering student at VNR VJIET, Hyderabad, graduating in 2027. Vehicles are where I started, but my interests go wider: electric vehicles, embedded systems, AI and mechanical design.
 
-Vehicles are changing quickly, from EVs to connected and self-driving systems. I want to keep learning and help shape the next upgrade.
+I follow what's next by trying it. I take a new idea, understand it properly and turn it into something I can test, using AI-assisted development.
 
 ### Questions I'm working on
 
@@ -38,6 +38,6 @@ Python, C++, MATLAB/Simulink, scikit-learn, FastAPI, React, ESP32, CAN, OBD-II, 
 
 ### Work with me
 
-I'm looking for internships and research in automotive software, embedded systems and EVs. I bring vehicle knowledge, curiosity and honesty about what works and what doesn't yet.
+I'm looking for internships and research in EVs, embedded systems, vehicle technology and mechanical engineering. I bring an engineer's curiosity, a habit of learning fast and honesty about what works and what doesn't yet.
 
 **[Message me on LinkedIn](https://www.linkedin.com/in/niroop-baliji-061a17374)**
