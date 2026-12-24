@@ -3,9 +3,11 @@
   <img src="assets/banner-light.svg" alt="Baliji Niroop. Building machines that sense, think and adapt." width="100%">
 </picture>
 
-**Every vehicle is full of signals. I build software that makes sense of them.**
+**Every vehicle is full of signals. I study them, work with them and build towards what comes next.**
 
-I'm a final-year Automobile Engineering student at VNR VJIET, Hyderabad, graduating in 2027. I know how vehicles work, and I write the code that listens to them.
+I'm a final-year Automobile Engineering student at VNR VJIET, Hyderabad, graduating in 2027. I like understanding how a vehicle works, finding what could be better and turning the idea into something I can test, using AI-assisted development.
+
+Vehicles are changing quickly, from EVs to connected and self-driving systems. I want to keep learning and help shape the next upgrade.
 
 ### Questions I'm working on
 
@@ -30,12 +32,12 @@ I'm a final-year Automobile Engineering student at VNR VJIET, Hyderabad, graduat
 **IDEAS, ISI Kolkata:** machine-learning internship on a four-person [engine oil project](https://github.com/Baliji-Niroop/engine-oil-health-prediction-IDEAS-2025)<br>
 **South Central Railway:** internship studying coach and wheel maintenance
 
-### Tools
+### Used in my projects
 
 Python, C++, MATLAB/Simulink, scikit-learn, FastAPI, React, ESP32, CAN, OBD-II, CATIA
 
 ### Work with me
 
-I'm looking for internships and research in automotive software, embedded systems and EVs. I test what I build, and I tell you what doesn't work yet.
+I'm looking for internships and research in automotive software, embedded systems and EVs. I bring vehicle knowledge, curiosity and honesty about what works and what doesn't yet.
 
 **[Message me on LinkedIn](https://www.linkedin.com/in/niroop-baliji-061a17374)**
