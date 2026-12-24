@@ -17,7 +17,7 @@ I follow what's next by trying it. I take a new idea, understand it properly and
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/can-dark.svg"><img src="assets/can-light.svg" alt="" width="48" height="48" align="left"></picture>
 **Is a sensor broken, or is the car under attack?**<br>
-[CAN-Guard](https://github.com/Baliji-Niroop/CAN-GUARD): 0.92 macro-F1 at telling them apart on simulated drives, against 0.46 for a simple baseline.
+[CAN-Guard](https://github.com/Baliji-Niroop/CAN-GUARD): 0.92 macro-F1 at telling them apart on simulated drives, against 0.45 for a simple baseline.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/bat-dark.svg"><img src="assets/bat-light.svg" alt="" width="48" height="48" align="left"></picture>
 **How healthy is this EV battery, and how sure are we?**<br>
