@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Baliji Niroop. Building machines that sense, think and adapt." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Baliji Niroop. Building machines that sense, think and adapt." width="100%">
 </picture>
 
 **Every vehicle is full of signals. I build software that makes sense of them.**
