@@ -3,9 +3,15 @@
   <img src="assets/hero-light.svg" alt="Baliji Niroop. Automobile engineering student exploring where vehicles meet IoT, AI and ML." width="100%">
 </picture>
 
-I'm a final-year B.Tech Automobile Engineering student at VNR VJIET, Hyderabad, graduating in 2027. I build software that helps find vehicle faults early, using diagnostics, CAN bus data, EV battery models and embedded systems.
+## If it moves, I want to make it think.
 
-**Open to internships, research and collaboration** in automotive software, embedded systems, vehicle diagnostics and EVs.
+I'm a final-year Automobile Engineering student at VNR VJIET, Hyderabad, graduating in 2027. My interest goes beyond cars, to bikes, drones and whatever comes next.
+
+Most machines only follow commands. I want to build ones that sense what is happening around them, understand it and adapt. AI and embedded systems are how I'm working towards that.
+
+I've started with vehicle diagnostics, CAN bus security and EV battery health. I learn by building, testing and being honest about what doesn't work yet.
+
+**Open to internships, research and collaboration** in intelligent vehicles, embedded systems, automotive software and EVs.
 
 [LinkedIn](https://www.linkedin.com/in/niroop-baliji-061a17374) · [All repositories](https://github.com/Baliji-Niroop?tab=repositories)
 
